@@ -1,0 +1,332 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.but{
+    font-size: 18px;
+    width: 138px;
+    height: 42px;
+    background: #FEC80B;
+    border: none;
+    border-radius: 3px;
+}
+
+.nav-link{
+    color: #000;
+}
+.nav-ul{
+    display: flex;
+    gap: 30px;
+    padding-top: 8px;
+}
+.inp{
+    padding: 20px;
+    width: 312px;
+    height: 36px;
+    border-radius: 40px;
+    border-width: 1px;
+    border: 1px solid #FEC80B
+}
+.i{
+    width: 40px;
+    height: 40px;
+    color: #000;
+}
+.nom{
+    width: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.127);
+}
+
+header {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+    text-align: center;
+    transition: background-image 0.5s ease;
+  }
+
+  /* orqa fonni qoraytirish */
+  header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  /* matn joyi */
+  .header-content {
+    position: relative;
+    z-index: 2;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  /* chap va o‘ng tugmalar */
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 3;
+  }
+
+  #leftArrow { left: 20px; }
+  #rightArrow { right: 20px; }
+
+  .butp1{
+    width: 185px;
+    height: 44px;
+    border: none;
+    background: #FEC80B;
+    border-radius: 3px;
+  }
+  
+  .butp2{
+    background: transparent;    
+    border: 2px solid #FEC80B;     
+    color: white;                
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+  .card1{
+    box-shadow: 0px 0px 24px 0px #96969647;
+    width: 312px;
+    border-radius: 3px;
+  }
+  .bu{
+    width: 175px;
+    height: 44px;
+    border-radius: 3px;
+    border: none;
+    background-color: #FEC80B;
+  }
+  .isuziy{
+    width: 700px;
+  }
+  .y-but{
+    width: 175px;
+    height: 44px;
+    border: none;
+    border-radius: 3px;
+    background-color: #FEC80B;
+  }
+
+
+  /* Katta ekranlar uchun (default holat) */
+.yechim h1 {
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.isuziy {
+  width: 100%;
+  height: auto;
+}
+.yechim{
+  padding-top: 100px;
+}
+.fon-fon{
+  width: 100%;
+  min-height: 381px;
+  background-color: #FEC80B;
+}
+.big-number {
+  display: block;            
+  font-size: 120px;           
+  font-weight: 700;
+  line-height: 1;
+}
+
+.years {
+  display: block;        
+  font-size: 24px;
+  margin-top: -10px;  
+  font-weight: 700;      
+}
+.gur{
+  width: 400px;
+}
+.chiziq{
+  width: 3px;
+  height: 377px;
+  background: #FEC80B;
+}
+.qiyin .gur {
+  width: 250px; /* kompyuterda */
+  height: auto;
+}
+.kart2{
+  background: #F9F9F9;
+
+}
+.kart{
+  width: 322px;
+  box-shadow: rgba(0, 0, 0, 0.311) 0px 0px 2px 0px;
+}
+.but-kart{
+  width: 146px;
+  height: 44px;
+  border: none;
+  border-radius: 3px;
+  background-color: #FEC80B;
+}
+.kart2{
+  width: 100%;padding-top: 150px;
+}
+.c1{
+  width: 312px;
+  box-shadow: rgba(0, 0, 0, 0.796) 0px 0px 1px 0px;
+}
+.futer1{
+  width: 100%;
+  background: #F2F2F2;
+}
+.as{
+  width: 295px;
+  height: 50px;
+  border-radius: 8px;
+  padding-left: 15px;
+}
+.q8{
+  width: 185px;
+  height: 44px;
+  border-radius: 5px;
+  border: none;
+  background-color: #FEC80B;
+}
+.futer{
+  width: 100%;
+  background-color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 992px) {
+  .col-lg-3 {
+    flex: 0 0 45%;
+    max-width: 45%;
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .col-lg-3 {
+    flex: 0 0 70%;
+    max-width: 70%;
+    margin: 0 auto 25px;
+  }
+}
+
+@media (max-width: 576px) {
+  .col-lg-3 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+
+@media (max-width: 992px) {
+  .qiyin .gur {
+    width: 200px;
+  }
+  .qiyin p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .qiyin .gur {
+    width: 160px;
+  }
+  .qiyin p {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .qiyin {
+    padding-top: 60px;
+  }
+  .qiyin .gur {
+    width: 130px;
+  }
+  .qiyin p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 992px) {
+  .yechim h1 {
+    font-size: 45px;
+    text-align: center;
+  }
+  .yechim p {
+    text-align: center;
+  }
+  .y-but {
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+/* 768px dan kichik (telefon) */
+@media (max-width: 768px) {
+  .yechim h1 {
+    font-size: 35px;
+  }
+  .yechim .col-lg-6 {
+    text-align: center;
+  }
+  .isuziy {
+    width: 90%;
+    margin-top: 20px;
+  }
+}
+
+/* 576px dan kichik (kichik telefon) */
+@media (max-width: 576px) {
+  .yechim h1 {
+    font-size: 28px;
+  }
+  .yechim p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}

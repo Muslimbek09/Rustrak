@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./bootstrap.css">
+</head>
+<body>
+    <!--navbar-->
+    <div class="navbar">
+        <div class="container d-flex justify-content-between flex-wrap">
+            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                <img src="./img/nav-logo.png" alt="">
+                <h5 style="font-size: 12px;">производство и продажа <br>автоспецтехники</h5>
+            </div> 
+            <div class="d-flex gap-5 flex-wrap">
+                <div>
+                    <h5 style="font-size: 12px; color: #00000071;">Время работы <br>г. Нижний Новгород ул. Торфяная, 35</h5>
+                </div>  
+                <div class="d-flex align-items-center gap-3">
+                    <h5 style="font-size: 12px; color: #00000071;">Для регионов: 8 (800) 77-77-210 <br>Нижний Новгород: 8 (831) 225-00-55</h5>
+                    <img src="./img/nav-log1.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--navbar end-->
+    <div class="nom"></div>
+    <!--navbar2-->
+    <div class="navbar2 pt-3">
+        <div class="container d-flex justify-content-between flex-wrap">
+            <div class="d-flex flex-wrap">
+                <button class="but">Каталог</button>
+                <ul class="nav-ul flex-wrap">
+                    <div class="li"><a href="#" class="nav-link">О нас</a></div>
+                    <div class="li"><a href="#" class="nav-link">Медиа</a></div>
+                    <div class="li"><a href="#" class="nav-link">Сервис</a></div>
+                    <div class="li"><a href="#" class="nav-link">Новости</a></div>
+                    <div class="li"><a href="#" class="nav-link">Контакты</a></div>
+                </ul>
+            </div>
+            <div class="d-flex gap-4 flex-wrap">
+                <div><input class="inp" type="text" placeholder="salom"></div>
+                <div class="d-flex gap-3 flex-wrap">
+                    <img class="i"  src="./img/i1.png" alt="">
+                    <img class="i" src="./img/i2.png" alt="">
+                    <img class="i" src="./img/i3.png" alt="">
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!--navbar2 end-->
+   
+    <!--header-->
+    <header id="header">
+
+        <!-- shu joyga yozasiz 👇 -->
+        <div class="header-content " style="text-align: start; padding: 80px;">
+          <h1>Завод-производитель <br> автоспецтехники</h1>
+          <p>ООО «РусТрак» — это компания, занимающаяся <br> производством и поставкой специализированной <br> техники и спецтранспорта</p>
+          <div>
+            <button class="butp1">Открыть каталог</button>
+            <button class="butp2">Заказать звонок</button>
+          </div>
+        </div>
+        <!-- ↑ shu joy ichida o‘zingiz xohlagan H1, P, BUTTON yozasiz -->
+    
+        <!-- chap va o‘ng tugmalar -->
+        <button id="leftArrow" class="arrow">&#10094;</button>
+        <button id="rightArrow" class="arrow">&#10095;</button>
+    
+      </header>
+      <!-- === BU JAVASCRIPT QISMI === -->
+      <script>
+        const header = document.getElementById('header');
+        const backgrounds = [
+          'url("./img/header-fon.png")',
+          'url("./img/fon2.jpg")',
+          'url("./img/fon3.png")'
+        ];
+        let index = 0;
+    
+        header.style.backgroundImage = backgrounds[index];
+    
+        document.getElementById('leftArrow').addEventListener('click', () => {
+          index = (index - 1 + backgrounds.length) % backgrounds.length;
+          header.style.backgroundImage = backgrounds[index];
+        });
+    
+        document.getElementById('rightArrow').addEventListener('click', () => {
+          index = (index + 1) % backgrounds.length;
+          header.style.backgroundImage = backgrounds[index];
+        });
+      </script>
+    <!--header end-->
+
+    <!--isuzi-->
+    <div class="isuzi">
+        <div class="container">
+            <h1 style="padding-top: 50px;">Категории</h1>
+            <div class="row" style="padding-top: 40px;">
+                <div class="col-lg-3">
+                    <div class="card1">
+                        <h5 class="p-4">Автофургоны</h5>
+                        <samp class="" style="color:rgba(0, 0, 0, 0)">sasasss</samp>
+                        <img class="" src="./img/img1.png" alt="">
+                  </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="card1">
+                        <h5 class="p-4">Автофургоны</h5>
+                        <samp class="" style="color:rgba(0, 0, 0, 0)">sasasss</samp>
+                        <img class="" src="./img/img1.png" alt="">
+                  </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="card1">
+                        <h5 class="p-4">Автофургоны</h5>
+                        <samp class="" style="color:rgba(0, 0, 0, 0)">sasasss</samp>
+                        <img class="" src="./img/img1.png" alt="">
+                  </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="card1">
+                        <h5 class="p-4">Автофургоны</h5>
+                        <samp class="" style="color:rgba(0, 0, 0, 0)">sasasss</samp>
+                        <img class="" src="./img/img1.png" alt="">
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--isuzi end-->
+    <div class="yechim">
+        <div class="container">
+            <div>
+                <div class="row d-flex align-items-center">
+                    <div class="col-lg-6">
+                        <h1>О компании <span class="text-warning">Рустрак</span></h1>
+                        <p class="pt-3">Наша компания не случайно занимает лидирующие позиции <br> на рынке спецтехники: каждый день мы вносим свой вклад в <br> развитие отечественного автопрома и укрепление <br> российской экономики.</p>
+
+                        <p>Наша компания снискала признание среди крупнейших <br> отечественных корпораций и государственных структур, став <br> поставщиком спецтехники для таких гигантов, как Газпром, <br> Росатом, Россети, РСК «МИГ» и других.</p>
+                        <button class="y-but">Подробнее -></button>
+                    </div>
+                    <div class="col-lg-6">
+                        <img class="isuziy" src="./img/isuzi.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--fon-->
+      <div class="fon-fon">
+        <div class="fon">
+            <div class="container">
+               <div class="row">
+
+                    <div class="col-lg-4"> 
+                      <h1><span class="big-number">5</span></h1>
+                      <span class="years">лет</span>
+                      <p>За 5 лет своей деятельности ООО <br> «РусТрак» превратилось в крупное <br> предприятие по производству и  <br> продаже специальной техники</p>
+                    </div>  
+
+                    <div class="col-lg-4"> 
+                        <h1><span class="big-number">95</span></h1>
+                        <span class="years">субъектов</span>
+                        <p>За 5 лет своей деятельности ООО <br> «РусТрак» превратилось в крупное <br> предприятие по производству и  <br> продаже специальной техники</p>
+                      </div> 
+
+                      <div class="col-lg-4"> 
+                        <h1><span class="big-number">10</span></h1>
+                        <span class="years">концернов</span>
+                        <p>За 5 лет своей деятельности ООО <br> «РусТрак» превратилось в крупное <br> предприятие по производству и  <br> продаже специальной техники</p>
+                      </div> 
+
+               </div>
+            </div>
+        </div>
+      </div>
+    <!--fon end-->
+
+    <!--qiyin-->
+       <div class="qiyin" style="padding-top: 100px;">
+          <div class="container">
+             <div class="row" style="align-items: center;">
+                <div class="col-lg-6 d-flex " style="align-items: center; flex-wrap: wrap;">
+                    <div class="clo-lg-3">
+                        <img class="gur" src="./img/Group 881.png" alt="">
+                    </div>
+                    <div class="col-lg-3" style="display: flex; flex-direction: column; gap: 20px;"> 
+                        <p>Собственное производство г</p>
+                        <p style="color: rgba(0, 0, 0, 0.299);">Конструкторское бюро</p>
+                        <p style="color: rgba(0, 0, 0, 0.286);">усьшсуц тсцтгт <br> мшлсты стышш</p>
+                        <p style="color: rgba(0, 0, 0, 0.285);">Постоянное улучшение <br> технологии</p>
+                        <p style="color: rgba(0, 0, 0, 0.262);">Сертификация ISO 9001</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="d-flex gap-3" style="align-items: center;">
+                        <div class="chiziq"></div>
+                        <div>
+                            <img src="./img/gayka.png" alt="">
+                            <p style="font-size: 16px; padding-top: 25px;">Производство располагается в цехах площадью более <br> 700 квадратных метров. Производство укомплектовано <br> современным оборудованием: Плазменная резка, <br> окрасочная камера, дробеструиная камера, сварочные <br> полуавтоматы, листогибочные станки,  станок <br> ленточнопильныи и др.</p>
+                        </div>
+                    </div>
+                </div>
+             </div>
+          </div>
+       </div>
+    <!--qiyin end-->
+        
+    <!--cart-->
+    <div class="kart2">
+        <div class="container">
+            <h1>Рекомендуемая продукция</h1>
+            <div class="row d-flex justify-content-around">
+                <div class="col-lg-3">
+                    <div class="kart">
+                        <img src="./img/is.png" alt="">
+                          <div class="" style="padding-left: 20px   ;">
+                            <h4 style="font-size: 18px;">HYUNDAI HD 78 c промтоварным <br> фургоном</h4>
+                            <h5 style="color: black; font-weight: 700; padding-top: 10px;">от 352 000₽</h5></div>
+                          <div class="d-flex" style="align-items: center; gap: 15px; padding: 15px;">
+                            <button class="but-kart">Подробнее</button>
+                             <p style="color: rgba(0, 0, 0, 0.219); padding-top: 10px;">Получить КП</p>
+                          </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="kart">
+                        <img src="./img/is.png" alt="">
+                          <div class="" style="padding-left: 20px   ;">
+                            <h4 style="font-size: 18px;">HYUNDAI HD 78 c промтоварным <br> фургоном</h4>
+                            <h5 style="color: black; font-weight: 700; padding-top: 10px;">от 352 000₽</h5></div>
+                          <div class="d-flex" style="align-items: center; gap: 15px; padding: 15px;">
+                            <button class="but-kart">Подробнее</button>
+                             <p style="color: rgba(0, 0, 0, 0.219); padding-top: 10px;">Получить КП</p>
+                          </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="kart">
+                        <img src="./img/is.png" alt="">
+                          <div class="" style="padding-left: 20px   ;">
+                            <h4 style="font-size: 18px;">HYUNDAI HD 78 c промтоварным <br> фургоном</h4>
+                            <h5 style="color: black; font-weight: 700; padding-top: 10px;">от 352 000₽</h5></div>
+                          <div class="d-flex" style="align-items: center; gap: 15px; padding: 15px;">
+                            <button class="but-kart">Подробнее</button>
+                             <p style="color: rgba(0, 0, 0, 0.219); padding-top: 10px;">Получить КП</p>
+                          </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="kart">
+                        <img src="./img/is.png" alt="">
+                          <div class="" style="padding-left: 20px   ;">
+                            <h4 style="font-size: 18px;">HYUNDAI HD 78 c промтоварным <br> фургоном</h4>
+                            <h5 style="color: black; font-weight: 700; padding-top: 10px;">от 352 000₽</h5></div>
+                          <div class="d-flex" style="align-items: center; gap: 15px; padding: 15px;">
+                            <button class="but-kart">Подробнее</button>
+                             <p style="color: rgba(0, 0, 0, 0.219); padding-top: 10px;">Получить КП</p>
+                          </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!--cart end-->
+    <!--ulug-->
+    <div class="ulug" style="padding-top: 100px;">
+        <div class="container">
+            <div class="h1">Новости</div>
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="c1">
+                        <img src="./img/cont.png" alt="">
+                        <samp class="p-2 pt-2">15.06.2021</samp>
+                        <p class="p-2" style="font-weight: 700;">КАМАЗ готовит конкурента <br> ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="" style="padding-left: 10px;">Подробнее -></p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="c1">
+                        <img src="./img/cont.png" alt="">
+                        <samp class="p-2 pt-2">15.06.2021</samp>
+                        <p class="p-2" style="font-weight: 700;">КАМАЗ готовит конкурента <br> ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="" style="padding-left: 10px;">Подробнее -></p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="c1">
+                        <img src="./img/cont.png" alt="">
+                        <samp class="p-2 pt-2">15.06.2021</samp>
+                        <p class="p-2" style="font-weight: 700;">КАМАЗ готовит конкурента <br> ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="" style="padding-left: 10px;">Подробнее -></p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="c1">
+                        <img src="./img/cont.png" alt="">
+                        <samp class="p-2 pt-2">15.06.2021</samp>
+                        <p class="p-2" style="font-weight: 700;">КАМАЗ готовит конкурента <br> ГАЗели и Валдая (первые ФОТО)</p>
+                        <p class="" style="padding-left: 10px;">Подробнее -></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--ulug end-->
+
+    <!--emblema-->
+    <div class="emblema" style="padding-top: 100px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="d-flex justify-content-between flex-wrap ">
+                        <img src="./img/o1.png" alt="">
+                        <img src="./img/o2.png" alt="">
+                        <img src="./img/o3.png" alt="">
+                        <img src="./img/o4.png" alt="">
+                        <img src="./img/o5.png" alt="">
+                        <img src="./img/o6.png" alt="">
+                        <img src="./img/o7.png" alt="">
+                        <img src="./img/o8.png" alt="">
+                        <img src="./img/o9.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--emblaema end-->
+
+    <!--futer1-->
+    <div class="futer1">
+        <div class="container">
+            <div class="men d-flex gap-5 ">
+                <div class="d1">
+                    <h1 class="pt-5">ОСТАЛИСЬ ВОПРОСЫ?</h1>
+                    <p>Оставьте свои контактные данные, и мы презвоним вам в ближайшее время</p>
+                    <div class="d-flex align-items-center gap-3 pt-3 flex-wrap">
+                        <div class="mb-3 d-flex flex-column">
+                            <label for="ism" class="form-labe" style="padding: 4px;">Имя</label>
+                            <input type="text" class="as  id="placeholder="Иван Иванов">
+                          </div>
+                          <div class="mb-3 d-flex flex-column">
+                         <label for="ism" class="form-labe" style="padding: 4px;">Телефон</label>
+                            <input type="text" class="as  id="placeholder="+7">
+                          </div>
+                         <div class="" style="padding-top: 13px;">
+                            <button class="q8">Открыть каталог</button>
+                         </div>
+                    </div> 
+                    <p style="color: rgba(0, 0, 0, 0.433);">Нажимая на кнопку отправить Вы соглашаетесь на обработку Ваших персональных данных компание ООО «Рустрак»</p>
+                </div>
+                <div>
+                    <img class="img-fluid" src="./img/zu.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--futer1 end-->
+
+    <!--futer-->
+    <div class="futer">
+        <div class="container">
+            <div class="row">
+               <div class="col-lg-6">
+                   <div class="pt-5">
+                    <p style="font-weight: 500;">Тел/факс: 8(831) 225-00-55</p>
+                    <p style="font-weight: 500;">Email: info@rtrf.ru</p>
+                    <p style="font-weight: 500;">Нижний Новгород, ул. Торфяная, 35</p>
+                    <button class="q8">Заказать звонок</button>
+                    </div>
+                    <p class="pt-5">2009 - 2021 © Rus - Trucks <br>
+                    Информация на сайте не является публичной офертой и носит <br> исключительно информационный характер</p>
+                    <p> Разработка R-top</p>
+                </div>
+                <div class="col-lg-6 d-flex pt-5 flex-wrap">
+                    <div class="col-lg-4">
+                      <div>
+                        <p class="" style="color: rgba(240, 248, 255, 0.363);">Название блока</p>
+                        <p>Категории</p>
+                        <p>Каталог</p>
+                        <p>Избранное</p>
+                        <p>О компании</p>
+                        <p>Вакансии</p>
+                        <div class="d-flex gap-2">
+                            <img src="./img/f1.png" alt="">
+                            <img src="./img/f2.png" alt="">
+                            <img src="./img/f3.png" alt="">
+                            <img src="./img/f4.png" alt="">
+                            <img src="./img/f5.png" alt="">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <p class="" style="color: rgba(240, 248, 255, 0.363);">Название блока</p>
+                        <p>Категории</p>
+                        <p>Каталог</p>
+                        <p>Избранное</p>
+                        <p>О компании</p>
+                        <p>Вакансии</p>
+                    </div>
+                    <div class="col-lg-4">
+                        <p class="" style="color: rgba(240, 248, 255, 0.363);">Название блока</p>
+                        <p>Категории</p>
+                        <p>Каталог</p>
+                        <p>Избранное</p>
+                        <p>О компании</p>
+                        <p>Вакансии</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--futer ned-->
+
+    <script src="./bootstrap.bundle.min.js"></script>
+</body>
+</html>
